@@ -1,0 +1,266 @@
+
+/* HOME PAGE */
+.home-page {
+  min-height: 100vh;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: Inter, sans-serif;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #212936;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo h2 {
+  font-size: 22px;
+  letter-spacing: -0.8px;
+}
+
+.logo-icon {
+  font-size: 32px;
+  color: #a78bfa;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #a1aab8;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+.nav-button {
+  padding: 11px 20px;
+  border: 1px solid #7655d9;
+  border-radius: 8px;
+  background: #7655d9;
+  color: white;
+  font-weight: 600;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 650px;
+  padding: 100px 20px 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background:
+    radial-gradient(
+      ellipse at 50% 35%,
+      rgba(112, 75, 220, 0.16),
+      transparent 55%
+    );
+}
+
+.hero-content {
+  max-width: 900px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid #42336d;
+  border-radius: 30px;
+  color: #b9a4ff;
+  background: rgba(118, 85, 217, 0.10);
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5.5vw, 66px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+  margin: 0 auto;
+  font-weight: 750;
+}
+
+.hero h1 span {
+  display: block;
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-content > p {
+  max-width: 650px;
+  margin: 25px auto;
+  color: #9ca3af;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* SEARCH BOX */
+.search-box {
+  max-width: 760px;
+  width: 100%;
+  margin: 38px auto 0;
+  padding: 9px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #161b22;
+  border: 1px solid #343b4b;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.search-box > span {
+  padding-left: 12px;
+  color: #a78bfa;
+  font-size: 23px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 5px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+}
+
+.search-box input::placeholder {
+  color: #737d8b;
+}
+
+.search-box button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(100deg, #7655d9, #536ee8);
+  color: white;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.search-box button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.hero-content .search-hint {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #727d8b;
+}
+
+/* DECORATIVE LABELS */
+.hero-decoration {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-top: 75px;
+  color: #7c8797;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.pulse-line {
+  color: #a78bfa;
+  font-size: 35px;
+}
+
+/* FEATURES */
+.features {
+  padding: 75px 20px;
+  text-align: center;
+  border-top: 1px solid #212936;
+  background: #10151d;
+}
+
+.features h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.features p {
+  color: #929baa;
+  font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #727d8b;
+  border-top: 1px solid #212936;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    display: none;
+  }
+
+  .hero {
+    padding: 75px 20px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .search-box {
+    flex-wrap: wrap;
+  }
+
+  .search-box input {
+    flex-basis: 70%;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+
+  .hero-decoration {
+    gap: 15px;
+    font-size: 9px;
+  }
+
+  .features h2 {
+    font-size: 21px;
+  }
+}

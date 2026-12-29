@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ProjectPulseApplication<com.projectpulse-ProjectPulse>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.projectpulse.ProjectPulse.ProjectPulseApplication",
+            "projectName": "com.projectpulse-ProjectPulse",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

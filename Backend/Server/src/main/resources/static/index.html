@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <title>ProjectPulse</title>
+    </head>
+    <body>
+        <h1>Welcome to ProjectPulse</h1>
+        <p>This is a simple Spring Boot application.</p>
+        <action method="post" th:action="@{/submit}" th:object="${data}">
+            <input type="text" th:field="*{name}" placeholder="Enter your name" />
+            <input type="email" th:field="*{email}" placeholder="Enter your email" />
+        </action>    
+        <button type="button">submit</button>
+    </body>
+</html>
